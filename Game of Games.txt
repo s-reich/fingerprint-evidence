@@ -1,0 +1,9 @@
+sha256: 5ba8aed4a5e5715f29fe4ed6c8eb62ad329270b57ec4b027628da0d38f043067  /tmp/tmp.V8xlpBO2Nf/repo.tar
+33 files, total 92160 bytes
+
+Latest commit:
+commit 846f9b92a84cf327050449f0b4cbb8a99488f707 (HEAD -> concepts-1, origin/concepts-1)
+Date:   Mon Dec 28 12:34:03 2026 +0100
+
+    first big draft to be handed to AI for review
+
